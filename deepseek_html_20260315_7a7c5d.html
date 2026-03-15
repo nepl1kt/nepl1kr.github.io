@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой адвокат</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            font-weight: 600;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            line-height: 1.5;
+        }
+
+        .advocate-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            font-size: 1.4em;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .advocate-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        .advocate-button:active {
+            transform: scale(0.95);
+        }
+
+        .advocate-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .advocate-button:hover::before {
+            left: 100%;
+        }
+
+        .discord-id {
+            background: #f0f0f0;
+            padding: 12px;
+            border-radius: 10px;
+            color: #555;
+            font-family: monospace;
+            font-size: 1.1em;
+            margin-top: 25px;
+            border: 1px dashed #764ba2;
+        }
+
+        .discord-id span {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚖️ Мой Адвокат</h1>
+        <p class="subtitle">Профессиональная юридическая помощь<br>всегда на связи</p>
+        
+        <!-- Кнопка "Мой адвокат" со ссылкой на Discord -->
+        <a href="https://discord.com/users/967848628989345803" 
+           class="advocate-button" 
+           target="_blank" 
+           rel="noopener noreferrer">
+            🎯 Мой адвокат
+        </a>
+
+        <div class="discord-id">
+            Discord ID: <span>967848628989345803</span>
+        </div>
+
+        <div class="footer">
+            Нажмите на кнопку чтобы связаться с адвокатом<br>
+            Откроется профиль Discord
+        </div>
+    </div>
+
+    <script>
+        // Небольшой скрипт для дополнительной аналитики (опционально)
+        document.querySelector('.advocate-button').addEventListener('click', function(e) {
+            console.log('Переход в Discord, ID: 967848628989345803');
+            // Здесь можно добавить код для отслеживания кликов
+        });
+    </script>
+</body>
+</html>
